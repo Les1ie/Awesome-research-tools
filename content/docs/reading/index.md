@@ -87,6 +87,7 @@ summary: 文献的管理、阅读、笔记、写作
 | 名称 | 状态 | 说明 |
 | :--- | :--- | :--- |
 | [Obsidian](https://obsidian.md/) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Freemium](https://img.shields.io/badge/Price-Freemium-orange) | 基于 Markdown 的本地知识管理工具，功能丰富，插件众多，免费。 |
+| [Knovum](https://github.com/madebyzan/knovum) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Free](https://img.shields.io/badge/Price-Free-green) | MIT 开源的本地优先知识工作台（macOS 14+ / Windows 10+）。网页、PDF、录音、视频收进同一块无限画布，语音转写和取字都在自己电脑上跑（whisper.cpp、PP-OCR），向量索引存在本地；AI 的每句话都能点到具体段落或时间点，来源改动会被标成过期。另外开一个只监听 127.0.0.1 的 MCP 服务器，可以让 Claude Desktop 之类的客户端读写知识库。 |
 | [语雀](https://www.yuque.com/) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Free](https://img.shields.io/badge/Price-Free-green) | 阿里知识库创建平台，支持 Markdown 格式，功能丰富，免费。 |
 | [Typora](https://typoraio.cn/) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Freemium](https://img.shields.io/badge/Price-Freemium-orange) | 免费轻简化 Markdown 笔记软件。 |
 
