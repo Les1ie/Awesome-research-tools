@@ -52,6 +52,7 @@ summary: 文献的管理、阅读、笔记、写作
 | [DeepL Write](https://www.deepl.com/write) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Freemium](https://img.shields.io/badge/Price-Freemium-orange) | 写作优化工具，支持学术、商业、技术等写作风格，免费免登录。 |
 | [Grammarly](https://app.grammarly.com/) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Freemium](https://img.shields.io/badge/Price-Freemium-orange) | 免费语法检测，有单词替换建议，付费订阅提供更专业的建议。 |
 | [QuillBot](https://quillbot.com/) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Freemium](https://img.shields.io/badge/Price-Freemium-orange) | 重写和增强句子、段落或文章（润色），部分功能收费。 |
+| [HumanPen](https://humanpen.net) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Freemium](https://img.shields.io/badge/Price-Freemium-orange) | 文档级 AI 改写：整篇 DOCX/PPTX 原位改写（PPTX 仍可编辑），按原文语言跨 35 语（含阿拉伯语）改写，保留格式/表格/引用；注册送 100 积分。 |
 
 <details>
 <summary><b>更多写作检查工具</b></summary>
