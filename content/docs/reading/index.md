@@ -110,3 +110,4 @@ summary: 文献的管理、阅读、笔记、写作
 | [acronymify](http://acronymify.com/search?q) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Free](https://img.shields.io/badge/Price-Free-green) | 给定关键词，对模型、算法等进行命名。 |
 | [PAPER DIGEST](https://www.paperdigest.org/) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Free](https://img.shields.io/badge/Price-Free-green) | 总结科研课题研究进展，分综述和相关文献。 |
 | [changes](http://mirrors.ibiblio.org/CTAN/macros/latex/contrib/changes/changes.english.pdf) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Free](https://img.shields.io/badge/Price-Free-green) | 用于追踪版本修订的 LaTeX 包，在 Overleaf 和 TexLive 中自带。 |
+| [LabBench Index](https://labbench-index.vercel.app) | ![Active](https://img.shields.io/badge/Status-Active-brightgreen) ![Free](https://img.shields.io/badge/Price-Free-green) | STEM 科研写作与开发者 AI/MCP 工具目录，按文献、LaTeX、学术写作、MCP 等分类整理工具资料、对比页和问答页，免费浏览。 |
